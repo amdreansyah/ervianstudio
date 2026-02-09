@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Expense Tracker – Simple & Offline</title>
+  <meta name="description" content="Daily Expense Tracker helps you manage your daily expenses easily. Offline, private, and no account required." />
+
+  <!-- Google Play Review Safe SEO -->
+  <meta name="robots" content="index, follow" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --secondary: #14b8a6;
+      --dark: #0f172a;
+      --gray: #64748b;
+      --bg: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 15px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--gray);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .cta {
+      background: var(--dark);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 30px;
+      margin-bottom: 14px;
+    }
+
+    .cta p {
+      opacity: 0.9;
+      margin-bottom: 24px;
+    }
+
+    .cta a {
+      display: inline-block;
+      background: var(--secondary);
+      color: var(--dark);
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+
+    footer .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    footer a {
+      color: #5eead4;
+      text-decoration: none;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <h1>Daily Expense Tracker</h1>
+    <p>Track your daily expenses easily. Offline, private, and no account required.</p>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="container">
+    <div class="section-title">
+      <h2>Why Choose This App?</h2>
+      <p>Designed for simplicity, privacy, and daily financial awareness.</p>
+    </div>
+
+    <div class="features">
+      <div class="card">
+        <h3>100% Offline</h3>
+        <p>Your data stays on your device. No cloud sync and no internet required.</p>
+      </div>
+      <div class="card">
+        <h3>No Login Required</h3>
+        <p>Use the app instantly without creating accounts or sharing personal data.</p>
+      </div>
+      <div class="card">
+        <h3>Simple & Fast</h3>
+        <p>Add expenses in seconds with a clean and distraction-free interface.</p>
+      </div>
+      <div class="card">
+        <h3>Privacy First</h3>
+        <p>No tracking, no analytics, and no data collection.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Available Soon on Google Play</h2>
+    <p>Built for users who value simplicity and privacy.</p>
+    <a href="#">Get it on Google Play</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h4>About</h4>
+        <p>Daily Expense Tracker is a simple personal finance application that helps users manage daily spending offline.</p>
+      </div>
+      <div>
+        <h4>Privacy</h4>
+        <p>This app does not collect or share personal data. <br />
+        <a href="#">Privacy Policy</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@yourdomain.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
